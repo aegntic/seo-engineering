@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="seo-engineering — SEO.engineering deployment infrastructure and automation tools" width="100%" />
+</p>
+
 # SEO.engineering
 
 ## Technical SEO Automation Platform
